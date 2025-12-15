@@ -1,0 +1,29 @@
+{
+  "name": "agnes.c",
+  "version": "0.2.0",
+  "description": "NES emulation library with an easy to use API; Krzysztof Gabis (2019).",
+  "keywords": [
+    "c",
+    "library",
+    "nes",
+    "nintendo",
+    "entertainment",
+    "system",
+    "emulation",
+    "game"
+  ],
+  "homepage": "https://github.com/nodef/agnes.c#readme",
+  "bugs": {
+    "url": "https://github.com/nodef/agnes.c/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nodef/agnes.c.git"
+  },
+  "license": "MIT",
+  "author": "wolfram77@gmail.com",
+  "main": "agnes.h",
+  "scripts": {
+    "test": "bash build.sh test"
+  }
+}
