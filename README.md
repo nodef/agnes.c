@@ -33,34 +33,44 @@ Full and working examples can be found in [examples directory](http://github.com
 
 ## Screenshots
 <p float="left">
-    <img src="screens/smb.png" alt="Super Mario Bros" width="256"/>
-    <img src="screens/smb3.png" alt="Super Mario Bros 3" width="256"/>
-    <img src="screens/kirby.png" alt="Kirby's Adventure" width="256"/>
-    <img src="screens/radracer2.png" alt="Rad Racer II" width="256"/>
-    <img src="screens/contra.png" alt="Contra" width="256"/>
-    <img src="screens/dk.png" alt="Donkey Kong" width="256"/>
+    <img src="https://github.com/kgabis/agnes/blob/master/screens/smb.png" alt="Super Mario Bros" width="256"/>
+    <img src="https://github.com/kgabis/agnes/blob/master/screens/smb3.png" alt="Super Mario Bros 3" width="256"/>
+    <img src="https://github.com/kgabis/agnes/blob/master/screens/kirby.png" alt="Kirby's Adventure" width="256"/>
+    <img src="https://github.com/kgabis/agnes/blob/master/screens/radracer2.png" alt="Rad Racer II" width="256"/>
+    <img src="https://github.com/kgabis/agnes/blob/master/screens/contra.png" alt="Contra" width="256"/>
+    <img src="https://github.com/kgabis/agnes/blob/master/screens/dk.png" alt="Donkey Kong" width="256"/>
 </p>
 
 ## Installation
+
 Run:
+
 ```bash
 $ npm i agnes.c
 ```
 
 And then include `agnes.h` as follows:
+
 ```c
-#include "node_modules/agnes.c/agnes.h"
+// main.c
+#include <agnes.h>
+
+int main() { /* ... */ }
 ```
 
-You may also want to include `agnes.c` as follows:
-```c
-#ifndef __AGNES_C__
-#define __AGNES_C__
-#include "node_modules/agnes.c/agnes.c"
-#endif
+Finally, compile while adding the path `node_modules/agnes.c` to your compiler's include paths.
+
+```bash
+$ clang -I./node_modules/agnes.c main.c  # or, use gcc
+$ gcc   -I./node_modules/agnes.c main.c
 ```
 
-This will include both the function declaration and their definitions into a single file.
+You may also use a simpler approach with the [cpoach](https://www.npmjs.com/package/cpoach.sh) tool, which automatically adds the necessary include paths of all the installed dependencies for your project.
+
+```bash
+$ cpoach clang main.c  # or, use gcc
+$ cpoach gcc   main.c
+```
 
 ## Testing
 Run ```cd node_modules/agnes.c/tests && run_tests.sh ROM_DIRECTORY``` to compile and run tests.
@@ -100,4 +110,12 @@ Also, many thanks to [Mateusz Belicki](https://github.com/mbelicki/) for all his
 
 ## License
 [The MIT License (MIT)](http://opensource.org/licenses/mit-license.php)
+
+<br>
+<br>
+
+
+[![](https://raw.githubusercontent.com/qb40/designs/gh-pages/0/image/11.png)](https://wolfram77.github.io)<br>
 [![SRC](https://img.shields.io/badge/src-repo-green?logo=Org)](https://github.com/kgabis/agnes)
+[![ORG](https://img.shields.io/badge/org-nodef-green?logo=Org)](https://nodef.github.io)
+![](https://ga-beacon.deno.dev/G-RC63DPBH3P:SH3Eq-NoQ9mwgYeHWxu7cw/github.com/nodef/agnes.c)
