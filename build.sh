@@ -38,10 +38,8 @@ echo ""
 
 # Test the project
 test() {
-echo "Running 01-simple.c ..."
-clang -I. -o 01.exe examples/01-simple.c   && ./01.exe && echo -e "\n"
-echo "Running 02-pipeline.c ..."
-clang -I. -o 02.exe examples/02-pipeline.c && ./02.exe && echo -e "\n"
+echo "Running 01-example.c ..."
+clang -I. -o 01.exe examples/01-example.c   && ./01.exe && echo -e "\n"
 }
 
 
